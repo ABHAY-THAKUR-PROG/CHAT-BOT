@@ -4,7 +4,7 @@ import google.generativeai as genai
 if "chat_data" not in st.session_state:
     st.session_state.chat_data =[]
 
-API_KEY = "AIzaSyAGZTjy8PnJYn166TTNFovAQ1h7jBrxzR8"
+API_KEY = "use your API key"
 
 genai.configure(api_key= API_KEY)
 
@@ -35,4 +35,5 @@ for key, data in st.session_state.chat_data:
         if key == "user":
             st.warning(data)
         else:
+
             st.success(data)
